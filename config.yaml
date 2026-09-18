@@ -1,0 +1,13 @@
+addition_cases:
+  - id: "positive_numbers"
+    a: 2
+    b: 3
+    expected: 5
+  - id: "negative_numbers"
+    a: -1
+    b: -5
+    expected: -6
+  - id: "zeros"
+    a: 0
+    b: 0
+    expected: 0
